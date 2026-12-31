@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>宸曦古诗接龙 隐私政策</title>
+  <style>
+    :root { --bg:#FBF8F1; --card:#FFFFFF; --ink:#2A2522; --sub:#73685F; --accent:#D9533F; --teal:#2F7A78; --line:#E6DDD0; --soft:#F7F1E5; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:24px 16px 48px; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.8; }
+    .card { max-width:780px; margin:0 auto; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:30px 26px 36px; box-shadow:0 8px 24px rgba(42,37,34,.06); }
+    .badge { display:inline-block; background:#EBF4F3; color:var(--teal); font-size:13px; font-weight:600; padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+    .head { text-align:center; margin-bottom:22px; padding-bottom:16px; border-bottom:1px solid var(--line); }
+    h1 { margin:0 0 8px; font-size:26px; letter-spacing:1px; }
+    .meta { color:var(--sub); font-size:14px; }
+    h2 { font-size:18px; color:var(--accent); margin:24px 0 8px; padding-left:10px; border-left:3px solid var(--accent); }
+    p, li { font-size:15px; margin:8px 0; }
+    ul { padding-left:20px; }
+    .tip { background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:14px; color:var(--ink); margin:14px 0; }
+    .footer { margin-top:28px; padding-top:16px; border-top:1px solid var(--line); font-size:14px; color:var(--sub); }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <div class="head">
+      <div class="badge">纯离线运行 · 儿童隐私守护</div>
+      <h1>《宸曦古诗接龙》隐私政策</h1>
+      <div class="meta">开发者：陈放 &nbsp;|&nbsp; 版本号：01.00.00 &nbsp;|&nbsp; 更新与生效日期：2026 年 12 月 31 日</div>
+    </div>
+
+    <p>欢迎您使用《宸曦古诗接龙》！本应用的开发者和运营者为「陈放」（以下简称“我们”）。我们非常重视您与孩子的个人信息及隐私安全，请在开始使用前仔细阅读本政策。</p>
+
+    <h2>一、纯单机离线承诺</h2>
+    <p>本应用是一款面向儿童与家庭的古诗朗读、离线语音接龙与 A4 练习纸排版工具。本应用<strong>已移除网络访问权限（INTERNET）</strong>，不设云端服务器，无需注册账号，不含任何第三方广告、统计分析、崩溃上报或行为追踪 SDK。所有古诗朗读、离线语音识别（Sherpa-ONNX）、智能拼音判定、学习打卡、易忘诗句本及 A4 PDF 生成均在您的设备本地完成，绝不向任何服务器上传个人信息。</p>
+
+    <h2>二、设备权限说明</h2>
+    <ul>
+      <li><strong>录音权限（RECORD_AUDIO）</strong>：仅在您和孩子主动进入语音接龙互动页面时按需动态申请，用于本地实时语音识别与背诵判定。麦克风音频仅在内存中实时处理，不上传网络、不留存录音文件。拒绝此权限后，仍可正常听示范朗读、浏览古诗、使用磨耳朵连播及导出打印练习纸。</li>
+      <li><strong>前台服务与媒体播放权限（FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK）</strong>：仅在您主动开启「磨耳朵连播」后台播放时使用，用于锁屏或切到后台时稳定播放古诗音频。</li>
+      <li><strong>通知权限（POST_NOTIFICATIONS）</strong>：仅在 Android 13 及以上系统按需申请，用于在锁屏与通知栏展示磨耳朵媒体播放控制条（播放/暂停/切歌）。拒绝后不影响前台播放。</li>
+      <li><strong>零网络与零冗余权限</strong>：本应用已在 AndroidManifest 中显式移除 <code>INTERNET</code> 权限，且不申请相机、相册/存储、定位、通讯录、电话、短信或应用列表读取等敏感权限。</li>
+    </ul>
+
+    <h2>三、本机设备码（ANDROID_ID）说明</h2>
+    <p>仅在您阅读并主动点击「同意并继续」后，应用才会在需要核验离线授权码时读取设备系统标识（Android 为 <code>ANDROID_ID</code>），并在本地计算不可逆摘要以生成设备码（形如 <code>CXIPOETRY-XXXX-XXXX</code>）。该设备码仅用于本地离线验签及监护人联系客服获取激活码时核对，绝不上传至任何服务器，也不用于识别或追踪个人。在您同意本政策前，应用严禁读取任何设备标识。</p>
+
+    <h2>四、仅保存在本机的数据与剪贴板使用</h2>
+    <p>学习进度、印章数量、易忘诗句记录、磨耳朵播单偏好及离线会员状态，均仅以加密形式保存在您的设备本地。系统剪贴板仅在您主动点击「复制设备码」「复制微信号」「粘贴」或「粘贴并激活」时按需读写，绝不在后台静默读取。</p>
+
+    <h2>五、会员服务说明（纯离线激活码）</h2>
+    <p>本应用新用户享有 3 天全功能免费试用，不含广告、不接入任何在线支付 SDK、无应用内购买（IAP）、无自动续费。高级会员权益仅通过监护人获取的离线激活码在本机由内置 ECDSA P-256 公钥离线验签解锁，全程零网络请求。</p>
+
+    <h2>六、第三方引擎与开源组件说明</h2>
+    <p>本应用基于 Unity 引擎开发，并内置开源离线语音推理组件（Sherpa-ONNX / ONNX Runtime / Silero VAD / GTCRN 降噪模型）。上述组件均仅在设备本地运行用于界面渲染、音频播放及离线语音识别，未接入任何联网、统计、广告或推送服务。</p>
+
+    <h2>七、未成年人保护及查阅与撤回权利</h2>
+    <div class="tip">
+      本应用不收集儿童的姓名、生日、联系方式、位置或肖像等任何个人信息，不设账号与社交功能。请父母或监护人在孩子使用前阅读本政策并陪同使用。
+    </div>
+    <p>您可随时在应用内「设置 — 隐私与数据管理」中再次查阅本政策全文，或通过家长算术验证锁<strong>撤回同意并一键清除全部本地数据</strong>；您也可以在系统「设置 — 应用 — 宸曦古诗接龙 — 存储」中清除数据或直接卸载应用以删除全部本地记录。</p>
+
+    <div class="footer">
+      <div>开发者名称：陈放</div>
+      <div>客服微信：cxi_support（我们将在 15 个工作日内响应您的咨询与申诉）</div>
+      <div>线上隐私政策地址：https://chenxiggle.github.io/cxipoetry-privacy/</div>
+    </div>
+  </article>
+</body>
+</html>
